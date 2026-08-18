@@ -1,2 +1,4 @@
-Created a football in blender. 
-I am trying to be an 3D artist.
+Blender (Basic)
+
+Blenderကို သုံးပြီးတော့ ဘောလုံးတစ်လုံးကို ဆွဲထားတာပါ။
+အခုမှ 3D ဆွဲနည်းကို စလေ့လာမယ့်သူတွေ လေ့လာလို့ရအောင် တင်ပေးထားပါတယ်။
